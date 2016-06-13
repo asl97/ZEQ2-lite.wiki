@@ -8,3 +8,17 @@ How they keep track of issue reported? I don't know.
 
 ### High cpu usage
 The main cause seem to be the fps setting, check your `zeq2config.cfg` and reduce the `seta com_maxfps`.
+
+### How to build it
+I don't know, the current head doesn't build for me (asl97).
+
+however the latest stable does build for me (asl97), first checkout the git repo then just run the build script.
+
+windows:
+IDK
+
+Linux:
+```bash
+git checkout Revision-1536
+make
+```
