@@ -15,7 +15,9 @@ I don't know, the current head doesn't build for me (asl97).
 however the latest stable does build for me (asl97), first checkout the git repo then just run the build script.
 
 windows:
+```
 IDK
+```
 
 Linux:
 ```bash
