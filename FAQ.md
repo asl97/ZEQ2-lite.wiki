@@ -9,7 +9,12 @@ How they keep track of issue reported? I don't know.
 ### Should I create a pull request here?
 Probably no, this is meant mostly for read only mirror of the official repo.
 
-It's a pain when you just want to check a single file from the past using svn
+### Why was this repo created?
+This was created as a backup in case anything happen to the official repo.
+
+It can also be use to point out a specific file in a point of time.
+
+It is also faster to clone the repo and checkout the repo to a specific point of time
 
 ### High cpu usage
 The main cause seem to be the fps setting, check your `zeq2config.cfg` and reduce the `seta com_maxfps`.
