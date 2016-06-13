@@ -6,6 +6,11 @@ Probably no, you should probably report them at the official issue reporting pla
 
 How they keep track of issue reported? I don't know.
 
+### Should I create a pull request here?
+Probably no, this is meant mostly for read only mirror of the official repo.
+
+It's a pain when you just want to check a single file from the past using svn
+
 ### High cpu usage
 The main cause seem to be the fps setting, check your `zeq2config.cfg` and reduce the `seta com_maxfps`.
 
